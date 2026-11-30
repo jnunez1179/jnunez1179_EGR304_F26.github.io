@@ -13,6 +13,7 @@ on a terminal via UART.
 *Unable to Use BMI270 due to assembly issues, so differing states and communication between boards
 done with button input.
 ## main.c
+
 ```c
 #include <xc.h>
 #include <stdint.h>
@@ -123,10 +124,3 @@ int main(void) {
     }
 }
 ````
-
-![schematic](schematic.png)
-
-
-## Resources
-
-The schematic as a PDF download is available [here](schematic.pdf), and the Zip folder of the project [here](egr304_Board_Project.zip).
