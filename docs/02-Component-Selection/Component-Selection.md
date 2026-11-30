@@ -3,11 +3,11 @@ title: Component Selection Example
 ---
 
 
-1. ICM-42688-P IMU
+1. BMI270 IMU
 
-    ![Image](IMU.png)
+    ![Image](BMI.png)
 
-    * $4.86/each
+    * $4.48/each
     * [link to product](https://www.digikey.com/en/products/detail/tdk-invensense/ICM-42688-P/10824934?s=N4IgTCBcDaIJIGECyBaALGAbADmygCiALoC%2BQA)
 
     | Pros                                           | Cons                                                                  |
